@@ -36,10 +36,11 @@ body {
   border-bottom: 4px solid var(--gold);
 }
 header {
-    background-image: url('/runesmith-logo.png');
+    background-image: url('/runeForgeLogoWithBackground.png');
     background-repeat: no-repeat;
     background-position: right 32px center;
     background-size: auto 100%;
+    padding: 8rem;
 }
 
 #root,
