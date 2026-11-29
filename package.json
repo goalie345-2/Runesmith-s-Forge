@@ -1,5 +1,6 @@
 {
   "name": "warhammerrunemanager",
+  "homepage": "https://tpstellar.github.io/Runesmith-s-Forge/",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -7,7 +8,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",
