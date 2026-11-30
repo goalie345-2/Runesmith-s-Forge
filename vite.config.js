@@ -9,6 +9,7 @@ export default defineConfig({
             registerType: 'autoUpdate',
             manifest: {
                 name: 'Runesmith\'s Forge',
+                base: '/Runesmith-s-Forge/',
                 short_name: 'RunesmithsForge',
                 description: 'A React app for making Warhammer Fantasy rune builds',
                 theme_color: '#ffffff',
