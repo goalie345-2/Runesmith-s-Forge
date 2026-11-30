@@ -50,7 +50,8 @@ export default function ResolutionLock({ children }) {
                 height: '100vh',
                 display: 'flex',
                 justifyContent: 'center',
-                alignItems: 'center',
+                flexDirection: 'row',
+                alignItems: 'flex-start',
                 overflow: 'hidden',
                 backgroundColor: 'transparent',
             }}
@@ -61,7 +62,7 @@ export default function ResolutionLock({ children }) {
                 width: stageStyle.width,
                 height: stageStyle.height,
                 transform: stageStyle.transform,
-                transformOrigin: 'center center',
+                transformOrigin: 'top center',
                 display: 'flex',
                 flexDirection: 'column',
                 overflow: 'hidden',
