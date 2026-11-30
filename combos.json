@@ -180,42 +180,6 @@
     "Creator": ""
   },
   {
-    "Combo Name": "Heat the Metal",
-    "Combo Type": "Structural",
-    "Effect": "Rooms store and capture ambient heat generated within and can then transfer that heat to a specific item or defined space inside the room, the melting point of the metal is lowered.",
-    "Component 1": "Rune of Forgeflame",
-    "Component 2": "Rune of Annealing",
-    "Component 3": "Rune of Copper",
-    "Component 4": "",
-    "Component 5": "",
-    "Notes": "",
-    "Creator": "Snorri Klausson"
-  },
-  {
-    "Combo Name": "Rouse the Forge",
-    "Combo Type": "Structural",
-    "Effect": "",
-    "Component 1": "",
-    "Component 2": "",
-    "Component 3": "",
-    "Component 4": "",
-    "Component 5": "",
-    "Notes": "",
-    "Creator": ""
-  },
-  {
-    "Combo Name": "True Adamant Maker",
-    "Combo Type": "Structural",
-    "Effect": "Can transform Gromril into Adamant. Can only be inscribed on Adamant.",
-    "Component 1": "Master Rune of Purification",
-    "Component 2": "Rune of Vigorous Furnace",
-    "Component 3": "Rune of Forgeflame",
-    "Component 4": "",
-    "Component 5": "",
-    "Notes": "",
-    "Creator": "Karstah Snorrisdottir"
-  },
-  {
     "Combo Name": "Adamant Maker Expurgation",
     "Combo Type": "Talismanic",
     "Effect": "Target is surrounded in an inverted magical shield, their body burns from inside as nearby magic can be used to generate enough heat to vaporize them in a flash of light. Devastatingly effective against Magical entities.\r\n\r\nA Rune array whose sole purpose is meant to channel the titanic energy needed to purify Gromril to the point that it becomes Adamant without destroying the smelter itself. The cost is so exorbitant that the array must spend a decade recharging.\r\nThe bar grows bright as the energy is pumped through it, growing so bright that it becomes near blinding before settling down to a sheen of silver said to bring a tear to the eye.",
@@ -477,18 +441,6 @@
     "Component 4": "",
     "Component 5": "",
     "Notes": "",
-    "Creator": "???"
-  },
-  {
-    "Combo Name": "Stonerest",
-    "Combo Type": "Structural",
-    "Effect": "Allies in the inscribed will have improved magic resistance and recover from curses more quickly, the effect is further improved if they are sleeping. If they sleep for at least six uninterrupted hours they will recover more quickly and wake up mentally and physically refreshed",
-    "Component 1": "Rune of Valaya",
-    "Component 2": "Rune of Thungni",
-    "Component 3": "Rune of Deep Rest",
-    "Component 4": "",
-    "Component 5": "",
-    "Notes": "Windsight: Harmful magic is broken down more quickly, and the Rune of Valaya synergizes with the Rune of Deep Rest, ensuring the target is immersed in a thin mist of Ghyran and Hysh. The Rune of Thungni and Valaya seem to have a unique interaction that improves the natural recovery speed of soul-based injuries. Scarring, rather than true healing",
     "Creator": "???"
   }
 ]
