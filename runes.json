@@ -44,7 +44,7 @@
   {
     "Rune Name": "Master Rune of Adamant",
     "Rune Category": "Armour",
-    "Rune Type": "Master Rune",
+    "Rune Type": "Master Rune, Lonely Rune",
     "Effect": "Makes armor and wearer incredibly tough and durable, comparable to a giant or granite gronti.",
     "Tags": "Constant, Augment, Enchantment, Defensive, Physical, Lonely",
     "Status": "Future",
@@ -830,7 +830,7 @@
     "Rune Category": "Talismanic",
     "Rune Type": "Master Rune, Lonely Rune",
     "Effect": "The user's physical stats and heat resistance match a Dragon (Sun Dragon).",
-    "Tags": " Constant, Augment, Flexible, Elemental, Physical, Odd, Power",
+    "Tags": " Constant, Augment, Flexible, Elemental, Physical, Odd, Power, Lonely",
     "Status": "Unknown",
     "Reagent(s)": "",
     "Known By": "Dvalin Drakkson",
@@ -5602,7 +5602,7 @@
   {
     "Rune Name": "Rune of Hearth and Home",
     "Rune Category": "Talismanic",
-    "Rune Type": "Rune",
+    "Rune Type": "Rune, Lonely Rune",
     "Effect": "",
     "Tags": "Activation, Cast, Enchantment, Mental, Group, Odd, Lonely",
     "Status": "Future",
@@ -7338,7 +7338,7 @@
   {
     "Rune Name": "Rune of Stone and Steel",
     "Rune Category": "Talismanic",
-    "Rune Type": "Rune",
+    "Rune Type": "Rune, Lonely Rune",
     "Effect": "",
     "Tags": "Activation, Cast, Enchantment, Physical, Solo, AOE, Odd, Lonely",
     "Status": "Future",
@@ -8276,7 +8276,7 @@
   {
     "Rune Name": "Rune of Wrath and Ruin",
     "Rune Category": "All",
-    "Rune Type": "Rune",
+    "Rune Type": "Rune, Lonely Rune",
     "Effect": "Causes explosion of heat and steam at a targeted area",
     "Tags": "Activation, Cast, Enchantment, Elemental, AOE, Lonely",
     "Status": "Future",
