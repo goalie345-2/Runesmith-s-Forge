@@ -20,7 +20,7 @@ const cursorCollisionDetection = (args) => {
 };
 
 // Calculate rune costs and slot usage
-const slotCost = (item) => item.runeCount ?? 1;
+const slotCost = (item) => (item.type === 'combo' ? 3 : item.runeCount ?? 1);
 const slotUsed = (items) => items.reduce((total, item) => total + slotCost(item), 0);
 
 // Determines which build slot an item qualifies for
