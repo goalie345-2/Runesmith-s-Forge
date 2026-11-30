@@ -278,6 +278,7 @@ export default function DragAndDrop({
                     >
                         <strong>{draggedItem.name}</strong>
                         <p>{draggedItem.description}</p>
+                        {draggedItem.components ? (<p>{draggedItem.components.filter(Boolean).join(', ')}</p>): (String.Empty)}
                     </div>,
                     document.body,
                 )
