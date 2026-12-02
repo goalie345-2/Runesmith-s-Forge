@@ -100,13 +100,13 @@ export default function App() {
         const searchText = query.toLowerCase();
 
         for (const entry of source) {
-            //we want to be searching through tags as well - this is probably close but not quite working
-            const nameMatches = entry.name.toLowerCase().includes(searchText) || entry.tags?.some(x=> x.value === searchText);
-            //tagmatches must be fixed now that categories is an array instead of a single value
+            const nameMatches = entry.name.toLowerCase().includes(searchText);
+            const descriptionMatches = entry.description.toLowerCase().includes(searchText);
+
             const tagMatches = selectedTags.length === 0 || selectedTags.some(x => entry.category.includes(x.value));
             const masterMatches = tab != "runes" || !isMasterChecked || isMasterChecked && !isMasterRune(entry);
 
-            if (nameMatches && tagMatches && masterMatches) {
+            if ((nameMatches || descriptionMatches) && tagMatches && masterMatches) {
                 matchingEntries.push(Object.assign({}, entry, { type }));
             }
         }
